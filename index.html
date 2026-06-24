@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sample Project</h1>
+      <div id="server-status" class="status-badge checking">Checking…</div>
+    </header>
+
+    <main>
+
+      <!-- Utilities section -->
+      <section class="card">
+        <h2>Utilities</h2>
+
+        <div class="tool">
+          <h3>Greet</h3>
+          <div class="inputs">
+            <input type="text" id="greet-name" placeholder="Name" value="World" />
+          </div>
+          <button onclick="greet()">Send</button>
+          <div class="result" id="greet-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Add</h3>
+          <div class="inputs">
+            <input type="number" id="add-a" placeholder="a" value="2" />
+            <span class="op">+</span>
+            <input type="number" id="add-b" placeholder="b" value="3" />
+          </div>
+          <button onclick="add()">Calculate</button>
+          <div class="result" id="add-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Clamp</h3>
+          <div class="inputs">
+            <input type="number" id="clamp-value" placeholder="value" value="15" />
+            <span class="op">in</span>
+            <input type="number" id="clamp-min" placeholder="min" value="0" />
+            <span class="op">–</span>
+            <input type="number" id="clamp-max" placeholder="max" value="10" />
+          </div>
+          <button onclick="clamp()">Clamp</button>
+          <div class="result" id="clamp-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Slugify</h3>
+          <div class="inputs">
+            <input type="text" id="slugify-text" placeholder="Text to slugify" value="Hello World!" />
+          </div>
+          <button onclick="slugify()">Slugify</button>
+          <div class="result" id="slugify-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Flatten</h3>
+          <div class="inputs">
+            <input type="text" id="flatten-input" placeholder='e.g. [1,[2,3],[4,[5]]]' value="[1,[2,3],[4,[5]]]" />
+          </div>
+          <button onclick="flatten()">Flatten</button>
+          <div class="result" id="flatten-result"></div>
+        </div>
+
+      </section>
+
+      <!-- Statistics section -->
+      <section class="card">
+        <h2>Statistics</h2>
+        <p class="section-note">Enter a comma-separated list of numbers.</p>
+
+        <div class="tool">
+          <h3>Mean</h3>
+          <div class="inputs">
+            <input type="text" id="mean-numbers" placeholder="e.g. 1,2,3,4,5" value="1,2,3,4,5" />
+          </div>
+          <button onclick="mean()">Calculate</button>
+          <div class="result" id="mean-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Median <span class="badge not-impl">not implemented</span></h3>
+          <div class="inputs">
+            <input type="text" id="median-numbers" placeholder="e.g. 1,2,3,4,5" value="1,2,3,4,5" />
+          </div>
+          <button onclick="median()">Calculate</button>
+          <div class="result" id="median-result"></div>
+        </div>
+
+        <div class="tool">
+          <h3>Mode <span class="badge not-impl">not implemented</span></h3>
+          <div class="inputs">
+            <input type="text" id="mode-numbers" placeholder="e.g. 1,2,2,3" value="1,2,2,3" />
+          </div>
+          <button onclick="mode()">Calculate</button>
+          <div class="result" id="mode-result"></div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
