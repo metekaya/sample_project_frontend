@@ -26,8 +26,7 @@ python3 -m http.server 8080
 
 ## Known Issues
 
-- Median and Mode buttons show a "not implemented" warning (backend returns 501)
-- Those badges in the UI still say "not implemented" even once backend is fixed
+- None currently.
 
 ## API_BASE
 

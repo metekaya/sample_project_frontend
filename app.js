@@ -114,13 +114,7 @@ async function median() {
   try { numbers = parseNumbers(document.getElementById('median-numbers').value); }
   catch (e) { show('median-result', e.message, 'err'); return; }
   const r = await call('/median', { numbers });
-  if (r.ok) {
-    show('median-result', `median = ${r.data.result}`);
-  } else {
-    // 501 = not implemented — show as warning, not error
-    const type = r.error?.includes('not implemented') ? 'warn' : 'err';
-    show('median-result', r.error, type);
-  }
+  r.ok ? show('median-result', `median = ${r.data.result}`) : show('median-result', r.error, 'err');
 }
 
 async function mode() {
@@ -128,10 +122,5 @@ async function mode() {
   try { numbers = parseNumbers(document.getElementById('mode-numbers').value); }
   catch (e) { show('mode-result', e.message, 'err'); return; }
   const r = await call('/mode', { numbers });
-  if (r.ok) {
-    show('mode-result', `mode = ${r.data.result}`);
-  } else {
-    const type = r.error?.includes('not implemented') ? 'warn' : 'err';
-    show('mode-result', r.error, type);
-  }
+  r.ok ? show('mode-result', `mode = ${r.data.result}`) : show('mode-result', r.error, 'err');
 }
